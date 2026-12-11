@@ -208,7 +208,7 @@
     const cat = q.get('cat') || 'all';
     const term = (q.get('q') || '').toLowerCase();
     const list = PRODUCTS.filter(p => (cat === 'all' || p.cat === cat) && (!term || (p.name + p.short).toLowerCase().includes(term)));
-    return `<div class="wrap page-head"><span class="eyebrow">Shop</span><h1>${cat === 'all' ? 'All peptides' : CATS[cat].name}</h1><p class="muted">Every product requires a provider consult. Prices shown are the monthly-plan rate.</p></div>
+    return `<div class="wrap page-head"><span class="eyebrow">Shop</span><h1>${cat === 'all' ? 'All peptides' : CATS[cat].name}</h1><p class="muted">Every product requires a provider consult. Starting prices reflect the 3-month plan.</p></div>
     <section style="padding-top:16px"><div class="wrap shop-layout">
       <aside class="filters">
         <input class="search" type="search" placeholder="Search peptides…" value="${esc(q.get('q') || '')}" id="shopSearch">

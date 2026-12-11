@@ -43,7 +43,7 @@ section{padding:72px 0}
 .main-nav{display:flex;align-items:center;gap:22px}
 .main-nav a{text-decoration:none;font-weight:500;font-size:.95rem}
 .main-nav a:not(.btn):hover{color:var(--accent)}
-.main-nav a.active{color:var(--accent)}
+.main-nav a.active:not(.btn){color:var(--accent)}
 .cart-count{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:11px;background:var(--ink);color:#fff;font-size:.72rem;padding:0 6px;margin-left:2px}
 .nav-toggle{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer}
 
@@ -257,8 +257,8 @@ table.tbl{width:100%;border-collapse:collapse;font-size:.9rem}
 .legal{max-width:760px}
 .legal h3{margin-top:28px}
 
-.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(120%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:.9rem;box-shadow:var(--shadow);transition:transform .25s;z-index:50}
-.toast.show{transform:translateX(-50%) translateY(0)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(200%);visibility:hidden;background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:.9rem;box-shadow:var(--shadow);transition:transform .25s,visibility .25s;z-index:50}
+.toast.show{transform:translateX(-50%) translateY(0);visibility:visible}
 
 /* footer */
 .site-footer{background:var(--ink);color:#fff;padding:56px 0 28px;margin-top:40px}
